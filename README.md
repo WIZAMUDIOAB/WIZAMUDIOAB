@@ -1,26 +1,26 @@
 # William Eberth Zamudio Abrego
 
-Estudiante de **Ingeniería de Sistemas** en la Universidad César Vallejo, 7.° ciclo en curso con 6.° ciclo concluido · Lima, Perú.
+Estudiante de **Ingeniería de Sistemas**, 7.° ciclo en curso con 6.° ciclo concluido · Lima, Perú.
 
 Desarrollo aplicaciones web full-stack, sistemas de escritorio en Java, soluciones de Business Intelligence sobre SQL Server y despliegues en la nube con énfasis en pruebas automatizadas y calidad de código.
 
 ---
 
-## Proyectos publicados y repositorios destacados
+## Proyectos en producción y repositorios destacados
 
-- **GRM — Gringo Repuestos Motor** · *Freelance · Oct. – Dic. 2026*  
+- **GRM — Gringo Repuestos Motor** · *Freelance · En producción*  
   Plataforma ERP web y catálogo digital con React, TypeScript, Vite, FastAPI en Python y PostgreSQL; despliegue en Cloudflare, Render y Neon con integración continua y respaldos diarios automatizados en GitHub Actions.  
   [Catálogo digital](https://catalogo-elgringo.pages.dev) · [Sistema ERP](https://taller-el-gringo-cloud.pages.dev) · *Código privado por contener operaciones y datos del cliente.*
 
-- **Corporación SOLDEMAR** · *Freelance · Nov. 2026*  
+- **Corporación SOLDEMAR** · *Freelance · En producción*  
   Sitio web corporativo bilingüe español e inglés para empresa agroexportadora, con gestión automatizada de consultas mediante Formspree y despliegue en Cloudflare.  
   [Sitio web](https://corporacionsoldemar.pages.dev) · [Repositorio público](https://github.com/WIZAMUDIOAB/corporacion-soldemar-web)
 
-- **FoodCore Desktop** · *Proyecto técnico con CI · 2026*  
+- **FoodCore Desktop** · *Proyecto técnico con CI*  
   Sistema de punto de venta e inventario en Java, JavaFX, Maven y MySQL, con pruebas automatizadas funcionales y E2E en TestFX y Playwright integradas en GitHub Actions.  
   [Repositorio público](https://github.com/WIZAMUDIOAB/foodcore-desktop)
 
-- **Proyecto de Business Intelligence** · *Datos y analítica · 2026*  
+- **Proyecto de Business Intelligence** · *Datos y analítica*  
   Limpieza, depuración y modelado de grandes volúmenes de datos en SQL Server, junto con dashboards interactivos en Power BI, Google Looker Studio y Excel.
 
 - **Sistema de Incidencias Informáticas** · *Proyecto académico Java MVC*  
